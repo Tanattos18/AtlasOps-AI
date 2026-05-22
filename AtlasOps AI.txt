@@ -1,0 +1,520 @@
+Perfeito. Vou te entregar uma **estrutura de documentação separada por área** e um **organograma funcional** para a empresa. A ideia aqui é que cada área vire um documento próprio, mesmo você sendo uma operação solo no início. [github](https://github.com/chatwoot/docs/blob/main/self-hosted.mdx)
+
+# Organograma da empresa
+
+```text
+Fundador / Diretor Geral
+│
+├── Comercial
+│   ├── Prospecção
+│   ├── Diagnóstico
+│   ├── Proposta
+│   └── Fechamento
+│
+├── Operações
+│   ├── Onboarding
+│   ├── Implantação
+│   ├── Suporte
+│   └── Manutenção
+│
+├── Produto
+│   ├── Definição do MVP
+│   ├── Roadmap
+│   ├── UX / Fluxos
+│   └── Validação com cliente
+│
+├── Automação & IA
+│   ├── Workflows
+│   ├── Agentes
+│   ├── Integrações
+│   └── Regras de decisão
+│
+├── Atendimento
+│   ├── Inbox
+│   ├── Respostas
+│   ├── SLA
+│   └── Escalonamento humano
+│
+├── Marketing
+│   ├── Captação de leads
+│   ├── Nutrição
+│   ├── Campanhas
+│   └── Conteúdo
+│
+└── Infraestrutura
+    ├── VPS / Docker
+    ├── GitHub / Deploy
+    ├── Backup
+    └── Monitoramento
+```
+
+Esse organograma é pensado para uma empresa pequena, mas já organizada como se fosse crescer. Mesmo sozinho, você pode tratar cada bloco como uma função separada. [docs.mautic](https://docs.mautic.org)
+
+# Roteiro da documentação por área
+
+## 1) Documento Institucional
+Esse é o documento “mãe” da empresa. Ele deve explicar:
+- nome da empresa;
+- missão;
+- visão;
+- valores;
+- problema que resolve;
+- público-alvo;
+- proposta de valor;
+- diferenciais;
+- modelo de negócio.  
+
+Esse arquivo serve para alinhar qualquer pessoa que entre no projeto e para deixar claro o que a empresa faz. [github](https://github.com/chatwoot/docs/blob/main/self-hosted.mdx)
+
+## 2) Documento Comercial
+Esse documento explica como a empresa vende. Ele deve conter:
+- quem é o cliente ideal;
+- dor principal do cliente;
+- oferta principal;
+- planos e preços;
+- forma de cobrança;
+- ciclo de vendas;
+- objeções comuns;
+- política de suporte;
+- política de implantação.  
+
+O Chatwoot e o ERPNext ajudam muito aqui porque a empresa pode registrar contatos, leads, vendas e suporte em sistemas separados, mas integrados. [chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans/)
+
+## 3) Documento de Produto
+Aqui você descreve o que a empresa entrega. Deve conter:
+- o que entra no MVP;
+- o que está fora do MVP;
+- módulos do sistema;
+- prioridades;
+- roadmap;
+- casos de uso;
+- critérios de sucesso;
+- melhorias futuras.  
+
+Esse documento evita que a empresa tente fazer tudo ao mesmo tempo. [thirvusoft](https://www.thirvusoft.com/blog/erpnext/erpnext-modules-complete-integrated-erp-guide)
+
+## 4) Documento de Atendimento
+Esse documento define como a empresa responde ao cliente. Ele deve incluir:
+- canais de atendimento;
+- horários;
+- tempo de resposta;
+- tipo de problema aceito;
+- escalonamento humano;
+- base de respostas prontas;
+- política de urgência;
+- fechamento de chamados.  
+
+O Chatwoot é a base ideal para isso, porque ele foi feito para self-host, controle de dados e atendimento com automações. [chatwoot](https://www.chatwoot.com/deploy/)
+
+## 5) Documento de Automação
+Esse é um dos mais importantes. Ele deve detalhar:
+- gatilho;
+- condição;
+- ação;
+- fallback;
+- logs;
+- responsáveis;
+- dependências;
+- erro esperado;
+- correção manual.  
+
+Aqui entram Activepieces, Dify e integrações externas. Mautic também pode participar dos fluxos de nutrição. [mautic](https://mautic.org)
+
+## 6) Documento de IA e Agentes
+Esse documento explica os agentes e seus papéis. Exemplo:
+- agente SDR;
+- agente suporte;
+- agente operacional;
+- agente financeiro;
+- agente CS.  
+
+Para cada agente, você define:
+- objetivo;
+- entrada;
+- saída;
+- ferramentas permitidas;
+- limites;
+- quando escalar para humano.  
+
+Isso é importante para não deixar a IA agir sem controle. [chatwoot](https://www.chatwoot.com/help-center/)
+
+## 7) Documento de Marketing
+Esse documento define como a empresa atrai clientes. Ele deve conter:
+- nicho;
+- canais de aquisição;
+- conteúdo;
+- campanhas;
+- nutrição;
+- oferta de entrada;
+- lead scoring;
+- conversão.  
+
+O Mautic é o bloco central aqui, porque ele foi feito para automação de marketing e gestão de contatos. [apps.make](https://apps.make.com/mautic)
+
+## 8) Documento de Infraestrutura
+Esse documento explica onde tudo roda. Deve conter:
+- VPS;
+- Docker Compose;
+- banco de dados;
+- backups;
+- domínio;
+- SSL;
+- GitHub;
+- CI/CD;
+- logs;
+- monitoramento.  
+
+Esse documento é o mapa técnico da operação. [youtube](https://www.youtube.com/watch?v=yPLrdLNu_so)
+
+## 9) Documento Financeiro
+Esse documento mostra quanto custa e quanto entra. Inclua:
+- custo da VPS;
+- custo de domínio;
+- custo de ferramentas;
+- custo de suporte;
+- receita por cliente;
+- margem estimada;
+- ponto de equilíbrio;
+- previsões.  
+
+No começo, esse documento pode ser simples, até em planilha, mas precisa existir.
+
+## 10) Documento de Suporte e SLA
+Esse documento explica:
+- o que a empresa oferece como suporte;
+- em quanto tempo responde;
+- quais tipos de problema atende;
+- horários;
+- exceções;
+- canais;
+- plano básico e premium.  
+
+Chatwoot tem suporte e planos self-host que ajudam a estruturar essa parte com clareza. [chatwoot](https://www.chatwoot.com/deploy/)
+
+# Ordem de criação dos documentos
+
+Eu criaria na seguinte sequência:
+
+1. Documento institucional.
+2. Documento comercial.
+3. Documento de produto.
+4. Documento de atendimento.
+5. Documento de automação.
+6. Documento de IA e agentes.
+7. Documento de marketing.
+8. Documento de infraestrutura.
+9. Documento financeiro.
+10. Documento de suporte e SLA.  
+
+Essa ordem vai do estratégico para o operacional, o que facilita muito quando você está sozinho. [docs.mautic](https://docs.mautic.org)
+
+# Estrutura de pastas sugerida
+
+```text
+atlasops-ai/
+├── 01-institucional/
+├── 02-comercial/
+├── 03-produto/
+├── 04-atendimento/
+├── 05-automacao/
+├── 06-ia-agentes/
+├── 07-marketing/
+├── 08-infraestrutura/
+├── 09-financeiro/
+├── 10-sla-suporte/
+└── README.md
+```
+
+Cada pasta pode ter um arquivo `documento.md` e, se quiser, um PDF exportado depois. [github](https://github.com/chatwoot/docs/blob/main/self-hosted.mdx)
+
+# Modelo de conteúdo por documento
+
+Para cada área, eu seguiria sempre essa fórmula:
+
+- **Objetivo da área**.
+- **O que ela faz**.
+- **O que ela não faz**.
+- **Ferramentas usadas**.
+- **Fluxo de trabalho**.
+- **Responsável**.
+- **Métricas**.
+- **Riscos**.
+- **Checklist de execução**.
+
+Isso deixa a documentação padronizada e fácil de crescer.
+
+# Como pensar a empresa
+
+Mesmo sendo uma operação solo, pense assim:
+- você é o fundador;
+- você também é o comercial;
+- você também é o operador;
+- você também é o suporte;
+- você também é o técnico;
+- você também é o marketing.  
+
+Mas a documentação deve fingir que há uma empresa maior, porque isso força organização, clareza e escala futura.
+
+# Próximo passo ideal
+
+O melhor próximo passo agora é eu transformar isso em **documentos prontos para copiar e colar**, começando por:
+1. Documento institucional,
+2. Documento comercial,
+3. Documento de produto,
+4. Documento de atendimento,
+5. Documento de automação.
+
+----------------------------------------------------------------------
+
+Sim — e eu faria essa documentação como se fosse o **manual oficial da sua empresa**, já pensando em vender, operar e escalar sem bagunça. Abaixo está uma versão completa, mas ainda enxuta o suficiente para você usar como base real. [chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans/)
+
+# Documentação da empresa
+
+## 1) Nome da empresa
+
+**AtlasOps AI**
+
+## 2) O que é a empresa
+
+A AtlasOps AI é uma empresa de automação operacional e atendimento com IA para pequenos e médios negócios. Ela integra atendimento, automação, CRM, marketing e gestão interna usando stack open source, com foco em baixo custo e implantação rápida. [frappe](https://frappe.io/erpnext/pricing)
+
+## 3) Missão
+
+Ajudar empresas a atender melhor, vender mais e operar com menos trabalho manual, usando automação e agentes de IA em infraestrutura própria. Isso reduz custo recorrente e dá mais controle sobre dados e processos. [chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans/)
+
+## 4) Visão
+
+Ser uma microempresa que começa simples, com operação enxuta, e evolui para uma plataforma SaaS B2B modular e escalável. O objetivo é construir uma base técnica e comercial que permita crescer sem reescrever tudo depois. [docs.mautic](https://docs.mautic.org)
+
+## 5) Público-alvo
+
+A empresa oferece serviços para:
+- clínicas e consultórios;
+- imobiliárias;
+- escritórios de contabilidade;
+- escolas e cursos;
+- agências de marketing;
+- prestadores de serviço B2B;
+- pequenas empresas com alto volume de atendimento.  
+
+Esses perfis se beneficiam de resposta rápida, follow-up e organização de leads, que são exatamente os pontos que a stack cobre. [chatwoot](https://www.chatwoot.com/pricing/)
+
+# 6) O que a empresa oferece
+
+## Serviço principal
+**Implantação de automação de atendimento e operação com IA.**
+
+Isso inclui:
+- central de atendimento omnichannel;
+- automação de respostas e triagem;
+- registro de leads;
+- nutrição de contatos;
+- integração com operação interna;
+- relatórios e acompanhamento. [frappe](https://frappe.io/erpnext/pricing)
+
+## Serviços complementares
+- configuração de canais;
+- treinamento da equipe;
+- documentação de uso;
+- manutenção mensal;
+- otimização de fluxos;
+- suporte técnico.  
+
+Esses serviços geram receita recorrente e ajudam a empresa a sair do modelo “projeto único”. [chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans)
+
+# 7) Stack de produtos
+
+| Componente | Função | Entrega ao cliente |
+|---|---|---|
+| [Chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans/) | Atendimento omnichannel | Inbox central, atendimento humano e automações de conversa.  [chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans/) |
+| [Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) | IA e agentes | Classificação, resposta assistida, fluxos de IA e apps LLM.  [docs.dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) |
+| [Activepieces](https://github.com/activepieces/activepieces) | Automação | Integra eventos entre sistemas e executa workflows.  [github](https://github.com/activepieces/activepieces) |
+| [ERPNext](https://frappe.io/erpnext/pricing) | Gestão interna | CRM, financeiro, projetos, vendas, estoque e processos.  [frappe](https://frappe.io/erpnext/pricing) |
+| [Mautic](https://docs.mautic.org) | Marketing automation | Nutrição, campanhas e jornadas de leads.  [docs.mautic](https://docs.mautic.org) |
+| [CapRover/Coolify] | Infra e deploy | Hospedagem self-hosted com Docker. |
+
+# 8) Como a empresa funciona
+
+## Fluxo de operação
+1. O lead entra por WhatsApp, e-mail ou chat.
+2. O atendimento cai no Chatwoot.
+3. Um workflow envia os dados para automação.
+4. A IA ajuda a classificar, responder ou resumir.
+5. O ERPNext registra o lead e o status.
+6. O Mautic dispara nutrição quando necessário.
+7. O time acompanha tudo por painel e relatórios. [docs.mautic](https://docs.mautic.org)
+
+## Modelo de entrega
+A AtlasOps AI vende implementação, suporte e manutenção. No começo, você pode vender como serviço; depois, transformar em produto recorrente. [chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans)
+
+# 9) Estrutura de papéis
+
+Como você está sozinho no início, você acumula funções, mas a empresa deve ter papéis definidos.
+
+| Papel | Responsabilidade |
+|---|---|
+| Fundador / Operador | Vende, implementa, documenta e atende clientes. |
+| Suporte | Resolve problemas, acompanha tickets e garante uso correto. |
+| Automação | Cria fluxos, integra sistemas e monitora falhas. |
+| Produto | Define o que entra no MVP e o que será futuro. |
+| Comercial | Prospecção, proposta e fechamento. |
+
+Mesmo sozinho, essa separação ajuda a pensar como empresa grande desde o começo.
+
+# 10) Oferta comercial
+
+## Plano 1 — Implantação
+Inclui:
+- diagnóstico;
+- configuração inicial;
+- criação de fluxos principais;
+- treinamento básico;
+- entrega documentada.
+
+## Plano 2 — Suporte mensal
+Inclui:
+- manutenção dos fluxos;
+- correções;
+- ajustes leves;
+- monitoramento básico.
+
+## Plano 3 — Evolução
+Inclui:
+- novos canais;
+- novas automações;
+- novos agentes;
+- integração com ERP/CRM/marketing.
+
+# 11) Preços sugeridos
+
+Como você quer custo quase zero no início, eu sugeriria preços simples e viáveis.
+
+| Serviço | Preço sugerido |
+|---|---|
+| Diagnóstico inicial | R$ 0 a R$ 150 |
+| Implantação básica | R$ 500 a R$ 2.000 |
+| Suporte mensal | R$ 150 a R$ 800 |
+| Evoluções sob demanda | sob orçamento |
+
+O ideal é começar barato para validar, mas não trabalhar de graça por muito tempo.
+
+# 12) Estrutura de custo
+
+## Custos iniciais
+- domínio;
+- VPS;
+- backups;
+- tempo de trabalho;
+- eventuais ferramentas de e-mail ou WhatsApp;
+- suporte técnico básico. [chatwoot](https://www.chatwoot.com/pricing/self-hosted-plans/)
+
+## Custos que você deve evitar no começo
+- equipe fixa;
+- muitos serviços pagos;
+- múltiplas VPS;
+- IA com uso intenso de GPU;
+- desenvolvimento de módulos desnecessários.  
+
+No seu cenário, **simplicidade é sobrevivência**.
+
+# 13) Suporte
+
+## Canais de suporte
+- e-mail;
+- WhatsApp;
+- Chatwoot;
+- formulário interno;
+- base de conhecimento.
+
+## Horário de suporte
+No começo, eu deixaria algo como:
+- segunda a sexta;
+- horário comercial reduzido;
+- SLA simples e honesto.
+
+## Tipos de suporte
+- dúvidas de uso;
+- correções;
+- ajustes leves;
+- monitoramento;
+- melhorias contratadas.
+
+# 14) Infraestrutura
+
+## Ambiente mínimo
+- 1 VPS;
+- Docker Compose;
+- GitHub como repositório;
+- GitHub Actions para deploy;
+- backup diário;
+- logs centralizados. [help.ovhcloud](https://help.ovhcloud.com/csm/en-vps-deploy-website-github-actions?id=kb_article_view&sysparm_article=KB0066184)
+
+## Ambiente de crescimento
+- produção separada de teste;
+- banco dedicado;
+- observabilidade;
+- filas;
+- storage externo;
+- monitoramento de uptime.
+
+# 15) Licenças e cuidados
+
+## Mais seguras para SaaS
+- MIT;
+- Apache 2.0;
+- BSD.  
+
+## Exigem atenção
+- GPLv3;
+- AGPL;
+- Fair-code / BSL / Sustainable Use.  
+
+Para a sua empresa, eu evitaria depender de licença restritiva no coração do produto. [erpresearch](https://www.erpresearch.com/pricing/erpnext)
+
+# 16) Política operacional
+
+## Princípios
+- começar simples;
+- automatizar só o que economiza tempo;
+- documentar tudo;
+- evitar dependência de plataforma fechada;
+- manter o cliente no centro.  
+
+## Regra de escalabilidade
+Só adicionar algo novo quando houver:
+- demanda real;
+- retorno claro;
+- capacidade de manter.
+
+# 17) Roadmap da empresa
+
+## Etapa 1
+Criar oferta, landing page e uma demonstração funcional.
+
+## Etapa 2
+Fechar os primeiros clientes e ajustar processo.
+
+## Etapa 3
+Padronizar instalação e suporte.
+
+## Etapa 4
+Transformar o que se repete em software próprio.
+
+## Etapa 5
+Escalar com produto e automação mais madura.
+
+# 18) Resumo executivo
+
+A AtlasOps AI é uma empresa solo, de baixo custo, que começa como serviço e evolui para SaaS. Ela usa Chatwoot, Dify, Activepieces, ERPNext e Mautic para entregar atendimento, automação, gestão e marketing com controle próprio da infraestrutura. [docs.dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose)
+
+Se você quiser, o próximo passo mais útil é eu montar isso em formato de **documento profissional pronto para uso**, com:
+- capa,
+- índice,
+- missão/visão/valores,
+- organograma,
+- oferta comercial,
+- pricing,
+- operação,
+- suporte,
+- SLA,
+- e anexos técnicos.

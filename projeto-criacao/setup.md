@@ -6,6 +6,7 @@ Checklist completo para tirar a empresa do papel, do registro ao primeiro client
 
 ## Indice
 
+0. [Projeto e Documentacao](#0-projeto-e-documentacao)
 1. [Legal e Financeiro](#1-legal-e-financeiro)
 2. [Infraestrutura](#2-infraestrutura)
 3. [Dominio e SSL](#3-dominio-e-ssl)
@@ -13,6 +14,18 @@ Checklist completo para tirar a empresa do papel, do registro ao primeiro client
 5. [Integracoes](#5-integracoes)
 6. [Comercial e Marketing](#6-comercial-e-marketing)
 7. [Primeiro Cliente](#7-primeiro-cliente)
+
+---
+
+## 0. Projeto e Documentacao
+
+- [x] Criar repositorio no GitHub (Tanattos18/AtlasOps-AI)
+- [x] Criar documentacao empresarial (10 areas)
+- [x] Criar landing page com HTML/CSS/JS
+- [x] Criar backend da API (Node.js + SQLite) para formulario de contato
+- [x] Criar Dockerfile e docker-compose.yml
+- [x] Criar documentacao do site (LEIAME.md)
+- [x] Criar checklist de setup (este documento)
 
 ---
 
@@ -98,7 +111,8 @@ Checklist completo para tirar a empresa do papel, do registro ao primeiro client
 ## 6. Comercial e Marketing
 
 ### Presenca digital
-- [ ] Criar landing page simples (dominio principal)
+- [x] Criar landing page com formulario funcional
+- [ ] Publicar landing page em dominio (VPS ou Vercel/Netlify)
 - [ ] Criar perfil no LinkedIn da empresa
 - [ ] Criar conta de e-mail profissional (contato@dominio.com)
 - [ ] Configurar WhatsApp Business

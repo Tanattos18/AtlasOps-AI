@@ -1,0 +1,14 @@
+version: '3'
+
+services:
+  site:
+    build: ./landing-page
+    container_name: atlasops-site
+    ports:
+      - "3001:3001"
+    volumes:
+      - atlasops-data:/app/backend/data
+    restart: always
+
+volumes:
+  atlasops-data:

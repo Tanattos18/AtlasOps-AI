@@ -178,11 +178,33 @@ Toda a documentacao da empresa esta organizada na pasta **`documentacao-empresar
 
 ---
 
+## Site institucional
+
+A landing page da AtlasOps AI esta em `landing-page/` e ja esta funcional com formulario de contato ativo.
+
+| Item | Detalhe |
+|---|---|
+| **Tecnologia** | HTML + CSS + JS + API Node.js + SQLite |
+| **Formulario** | Envia mensagens para `/api/contact` e armazena em banco |
+| **Docker** | `docker compose up -d` na raiz do projeto sobe o site completo |
+| **Documentacao** | [`landing-page/LEIAME.md`](landing-page/LEIAME.md) |
+| **Porta** | `3001` |
+
+### Para rodar
+
+```bash
+docker compose up -d
+```
+
+Acessar `http://localhost:3001`. As mensagens do formulario ficam salvas no volume `atlasops-data` e podem ser consultadas em `/api/messages`.
+
+---
+
 ## Roadmap
 
 | Etapa | Descricao | Status |
 |---|---|---|
-| **Etapa 1** | Criar oferta, landing page e demonstracao funcional | Em andamento |
+| **Etapa 1** | Criar oferta, landing page e demonstracao funcional | Concluido |
 | **Etapa 2** | Fechar primeiros clientes e ajustar processo | Pendente |
 | **Etapa 3** | Padronizar instalacao e suporte | Pendente |
 | **Etapa 4** | Transformar o que se repete em software proprio | Pendente |
